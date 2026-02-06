@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <h1>Snake</h1>
+        <div class="meta">
+          <div>Score: <span id="score">0</span></div>
+          <div id="status">Press Space to start</div>
+        </div>
+      </header>
+
+      <section class="game">
+        <div id="board" class="board" aria-label="Snake board" role="img"></div>
+      </section>
+
+      <section class="controls">
+        <button id="restart" class="btn">Restart</button>
+        <div class="hint">Arrow keys or WASD · Space to pause/resume</div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
